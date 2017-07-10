@@ -7,6 +7,7 @@ Dokumentace projektu ESHOP pro TRAINEE program.
 ## FURPS+
 
 **F**uncionality
+
 Požadavky na funkcionalitu.
 
 - Přihlašován uživatelů
