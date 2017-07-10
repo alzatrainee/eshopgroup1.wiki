@@ -38,7 +38,7 @@ Požadavky na spravovatelnost.
 
 - Eshop nemusí být lehce spravovatelný, není tedy zapotřebí žádný admin modul.
 
-**+**Plus
+**P**lus
 
 Další požadavky.
 
@@ -52,3 +52,6 @@ DOPLNIT
 
 DOPLNIT
 
+# Implementace
+
+DOPLNIT
